@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+virtualEnv/
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Environment variables & secrets (API keys, tokens)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Jupyter Notebook & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# GenAI / ML / local data artifacts (uncomment if you don't want to track large local files)
+# data/
+# *.sqlite3
+# *.db
+# chroma/
+# faiss_index/
+# models/
+# *.bin
+# *.safetensors
+# *.pt
+# *.pth
